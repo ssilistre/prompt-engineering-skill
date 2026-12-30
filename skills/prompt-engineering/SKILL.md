@@ -34,6 +34,7 @@ Aşağıdaki durumlarda otomatik devreye gir:
 | Geçmiş başarılı pattern'leri hatırla / sakla | `references/mempalace-integration.md` |
 
 **Template'ler** (`templates/` altında) — hazır iskelet doldur:
+
 - `costar-template.md` — genel amaçlı prompt
 - `cot-template.md` — `<thinking>` + `<answer>` yapılı
 - `rag-template.md` — kaynak metinden cevap üretme

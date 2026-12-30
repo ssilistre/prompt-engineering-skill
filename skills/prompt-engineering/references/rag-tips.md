@@ -7,6 +7,7 @@ Kurumsal projelerde **doğru doküman → doğru cevap** zinciri için 6 katmanl
 Yanlış: Sabit 1000 karakter blokları → cümle ortasından bölünür, semantik bütünlük gider.
 
 Doğru:
+
 - **Recursive splitter** — önce paragrafa, sonra cümleye, son çare karaktere böl
 - **Chunk boyutu:** 300-800 token (model context'ine göre ayarla)
 - **Overlap:** %10-20 (önceki chunk'tan biraz taşır, kayıp önler)
@@ -30,8 +31,8 @@ chunk = {
 
 Her chunk'a sorgu sırasında filtre olarak kullanılacak etiketler ekle:
 
-| Metadata | Kullanım |
-|----------|----------|
+| Metadata | Kullanım | Örnek |
+| -------- | -------- | ----- |
 | `source` | Hangi dokümandan | "Sadece 2024 raporlarından getir" |
 | `date` | Doküman tarihi | Eski versiyonları ele |
 | `category` | Konu etiketi | "Sadece HR politikaları" |
@@ -41,6 +42,7 @@ Her chunk'a sorgu sırasında filtre olarak kullanılacak etiketler ekle:
 ## 3. Hybrid Search (Semantic + Keyword)
 
 Tek başına semantic search bazı durumlarda kötü:
+
 - Spesifik isimler ("Müşteri X", "Hata 401")
 - Kısa sorgular
 - Sayılar / kodlar

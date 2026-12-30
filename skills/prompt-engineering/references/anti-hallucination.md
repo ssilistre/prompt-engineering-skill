@@ -120,6 +120,7 @@ Aşama 2: Aynı modele şunu sor:
 ## Test Stratejisi
 
 Halüsinasyon testi için:
+
 1. **Tuzak soru ekle:** dokümanda olmayan bir konu sor → model "belirtilmemiş" demeli
 2. **Çelişki injection:** iki çelişen ifade ekle → model çelişkiyi raporlamalı
 3. **Tarih kayması:** dokümanın eski olduğunu söyle → model güncellik uyarısı vermeli

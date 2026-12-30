@@ -5,11 +5,13 @@ Tek dev prompt yerine **ardışık küçük prompt'lar**. Karmaşık/çok dosyal
 ## Neden Zincirleme?
 
 **Tek prompt sorunları:**
+
 - Çok büyük → model bağlamı kaybeder
 - Hata bulması zor → hangi adım yanlıştı?
 - Yeniden çalıştırması pahalı → tek değişiklik için tümünü yeniden üret
 
 **Zincir avantajları:**
+
 - Her adım tek sorumluluk → debug kolay
 - Adım çıktısı insan veya başka model tarafından doğrulanabilir
 - Başarısız adımı tek başına yeniden çalıştırırsın
@@ -73,7 +75,9 @@ o dosyaların kodunu yazma. Sadece app.py.
 # app.py
 {{kod buraya}}
 ```
+
 </output_format>
+
 ```
 
 ### Adım 3 Prompt Örneği
@@ -108,6 +112,7 @@ Kontrol et:
 ```
 A → B → C
 ```
+
 B, A'nın çıktısını kullanır. Klasik pipeline.
 
 ### B. Parallel-Fan-Out
@@ -117,6 +122,7 @@ B, A'nın çıktısını kullanır. Klasik pipeline.
 A ─────┼─→ B2 ─┼─→ C
        └─→ B3 ─┘
 ```
+
 A tek başına çalışır, sonuçtan paralel B1/B2/B3, hepsini C birleştirir.
 
 **Use case:** 10 dosya yaz → her dosya paralel → birleştirip tutarlılık denetle.

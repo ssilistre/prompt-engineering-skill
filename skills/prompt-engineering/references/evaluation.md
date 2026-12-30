@@ -42,6 +42,7 @@ Promptu test etmek için **gerçek kullanım senaryolarından** 20-100 adet "inp
 ```
 
 **Kritik kategoriler:**
+
 - `faktüel-temel` — bilinmesi gerekenler
 - `tuzak-soru` — model uydurmamalı
 - `edge-case` — uzun input, boş input, özel karakter
