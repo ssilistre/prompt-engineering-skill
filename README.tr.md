@@ -19,7 +19,7 @@ Chain-of-Thought, RAG, COSTAR ve self-improving loop teknikleri tek bir skill i�
 Claude Code, Cursor, Codex, Gemini CLI ve 50'den fazla agent ile uyumlu.
 
 ```bash
-npx skills add unkownpr/prompt-engineering-skill
+npx skills add ssilistre/prompt-engineering-skill
 ```
 
 </div>
@@ -80,19 +80,19 @@ Sonuç: skill 10+ dosya ve binlerce satır içerse de tipik bir konuşmada ekled
 **Tüm desteklenen agent'lara global olarak yükle:**
 
 ```bash
-npx skills add unkownpr/prompt-engineering-skill -g
+npx skills add ssilistre/prompt-engineering-skill -g
 ```
 
 **Sadece Claude Code'a yükle:**
 
 ```bash
-npx skills add unkownpr/prompt-engineering-skill -g -a claude-code
+npx skills add ssilistre/prompt-engineering-skill -g -a claude-code
 ```
 
 **Önce içeriği listelemek istersen:**
 
 ```bash
-npx skills add unkownpr/prompt-engineering-skill --list
+npx skills add ssilistre/prompt-engineering-skill --list
 ```
 
 > [!TIP]
@@ -239,9 +239,9 @@ Classify the incoming customer email into exactly one of these categories:
 
 ## 📄 Lisans ve İletişim
 
-MIT &copy; [ssilistre](https://ssilistre.dev) &nbsp;·&nbsp; 🐙 [@unkownpr](https://github.com/unkownpr)
+MIT &copy; [ssilistre](https://ssilistre.dev) &nbsp;·&nbsp; 🐙 [@ssilistre](https://github.com/ssilistre)
 
-Geri bildirim ve özellik önerileri için [Issues](https://github.com/unkownpr/prompt-engineering-skill/issues). PR'lara açığım.
+Geri bildirim ve özellik önerileri için [Issues](https://github.com/ssilistre/prompt-engineering-skill/issues). PR'lara açığım.
 
 <div align="center">
 

@@ -19,7 +19,7 @@ Chain-of-Thought, RAG, COSTAR, and self-improving loop techniques bundled into a
 Compatible with Claude Code, Cursor, Codex, Gemini CLI, and 50+ other agents.
 
 ```bash
-npx skills add unkownpr/prompt-engineering-skill
+npx skills add ssilistre/prompt-engineering-skill
 ```
 
 </div>
@@ -80,19 +80,19 @@ Result: even though the skill contains 10+ files and thousands of lines, the loa
 **Install globally to all supported agents:**
 
 ```bash
-npx skills add unkownpr/prompt-engineering-skill -g
+npx skills add ssilistre/prompt-engineering-skill -g
 ```
 
 **Install to Claude Code only:**
 
 ```bash
-npx skills add unkownpr/prompt-engineering-skill -g -a claude-code
+npx skills add ssilistre/prompt-engineering-skill -g -a claude-code
 ```
 
 **List the contents first:**
 
 ```bash
-npx skills add unkownpr/prompt-engineering-skill --list
+npx skills add ssilistre/prompt-engineering-skill --list
 ```
 
 > [!TIP]
@@ -239,9 +239,9 @@ Classify the incoming customer email into exactly one of these categories:
 
 ## 📄 License & Contact
 
-MIT &copy; [ssilistre](https://ssilistre.dev) &nbsp;·&nbsp; 🐙 [@unkownpr](https://github.com/unkownpr)
+MIT &copy; [ssilistre](https://ssilistre.dev) &nbsp;·&nbsp; 🐙 [@ssilistre](https://github.com/ssilistre)
 
-Feedback and feature requests welcome at [Issues](https://github.com/unkownpr/prompt-engineering-skill/issues). PRs welcome.
+Feedback and feature requests welcome at [Issues](https://github.com/ssilistre/prompt-engineering-skill/issues). PRs welcome.
 
 ---
 
