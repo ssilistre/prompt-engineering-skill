@@ -4,7 +4,7 @@
 
 # 🧠 Prompt Engineering Skill
 
-### An Agent Skill for getting consistent, accurate, and reproducible output from LLMs
+## An Agent Skill for getting consistent, accurate, and reproducible output from LLMs
 
 [🇹🇷 Türkçe](./README.tr.md) &nbsp;·&nbsp; **🇬🇧 English**
 
@@ -31,7 +31,7 @@ npx skills add ssilistre/prompt-engineering-skill
 Makes prompt engineering systematic in AI projects. When the agent detects one of these situations, the skill auto-activates and treats your request like an experienced prompt engineer would:
 
 | Situation | How the Skill Helps |
-|-----------|---------------------|
+| --------- | ------------------- |
 | You're getting broken or incomplete output from an LLM | Finds the root cause of the hallucination and suggests preventive techniques |
 | You're writing a new prompt from scratch | Picks the right scaffold (COSTAR or Chain-of-Thought) and delivers a ready skeleton |
 | You're building a RAG system | Concrete suggestions for retrieval quality, chunking, re-ranking, and citation patterns |
@@ -177,9 +177,9 @@ prompt-engineering-skill/
 
 ## 🧩 Supported Agents
 
-The skill is **compatible with 50+ agents** because it follows the Agent Skills spec:
+The skill is **compatible with [50+ agents](https://agentskills.io/clients)** because it follows the Agent Skills spec:
 
-Claude Code · Cursor · Codex · Gemini CLI · OpenCode · GitHub Copilot · Amp · Goose · Roo Code · Continue · Kiro · Crush · Windsurf · Factory · Junie · and [more](https://agentskills.io/clients)
+Claude Code · Cursor · Codex · Gemini CLI · OpenCode · GitHub Copilot · Amp · Goose · Roo Code · Continue · Kiro · Crush · Windsurf · Factory · Junie · and more
 
 ---
 
@@ -230,6 +230,7 @@ Classify the incoming customer email into exactly one of these categories:
 ````
 
 **The skill also ships with:**
+
 - A 10-example golden dataset (2-3 per category)
 - An LLM-as-judge rubric (3 criteria: correct category, no unwanted output, edge case handling)
 - An edge case list (empty email, multi-intent, sarcastic tone, foreign language)

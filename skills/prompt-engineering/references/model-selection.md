@@ -18,12 +18,14 @@ Farklı modeller farklı görevler için optimize edilmiştir. Doğru modeli se�
 ## Claude (Anthropic)
 
 **Güçlü yönleri:**
+
 - XML etiketlerini en iyi anlayan model
 - `<thinking>` ile scratchpad reasoning kusursuz
 - Uzun bağlam takibi (Sonnet 1M token)
 - Frontend kodu ve karmaşık doküman analizi
 
 **Taktikler:**
+
 - XML her zaman: `<instructions>`, `<context>`, `<example>`, `<thinking>`
 - Sistem prompt'u kısa tut, asıl talimatları user message'a koy
 - `<thinking>` etiketi otomatik çağrılır — açıkça izin ver
@@ -50,12 +52,14 @@ Sonra <answer> içinde kodu yaz.
 ## Qwen (Alibaba)
 
 **Güçlü yönleri:**
+
 - Kurumsal RAG için fine-tune edilmiş
 - Çince-İngilizce iki yönlü mükemmel
 - Qwen-Coder: kod görevlerinde rekabetçi
 - COSTAR çerçevesi ile çok iyi çalışır
 
 **Taktikler:**
+
 - COSTAR şablonunu birebir uygula (`frameworks.md`)
 - RAG'da kaynakları açık `<doc id="1">...</doc>` formatında ver
 - Türkçe görevlerde olası — Llama/Mistral'dan iyi sonuç
@@ -63,28 +67,34 @@ Sonra <answer> içinde kodu yaz.
 ## Kimi (Moonshot)
 
 **Güçlü yönleri:**
+
 - Çok uzun bağlam (1M+ token)
 - Devasa metin özetleme
 - Long-form analiz
 
 **Taktikler:**
+
 - Devasa metni tek seferde verme — **recursive summarization** kullan:
+
   ```
   Adım 1: Metni 50K token bloklarına böl
   Adım 2: Her blok için 1-sayfa özet
   Adım 3: Özetleri birleştir, tekrar özet (recursion)
   Adım 4: Nihai cevabı en üst özet seviyesinden üret
   ```
+
 - Çok uzun bağlamda "needle in haystack" testi yap — model orta bölümleri kaçırabilir
 
 ## MiniMax (ABAB / M-serisi)
 
 **Güçlü yönleri:**
+
 - Plan-Act-Reflect döngüsü üzerine eğitilmiş
 - Tool use ve agentic workflow için ideal
 - Kodlama agent görevlerinde rekabetçi
 
 **Taktikler:**
+
 - Agentic prompt'larda `<plan>`, `<act>`, `<reflect>` etiketlerini kullan
 - Hata onarma döngüleri (compile → test → fix) için optimize
 - Çok aşamalı görevde `<thinking>` yerine `<plan>` tercih et
@@ -92,11 +102,13 @@ Sonra <answer> içinde kodu yaz.
 ## GPT-4 / GPT-4o (OpenAI)
 
 **Güçlü yönleri:**
+
 - Genel amaçlı, geniş ekosistem
 - Function calling olgun
 - JSON mode garantili yapısal çıktı
 
 **Taktikler:**
+
 - `response_format={"type": "json_object"}` ile JSON garantile
 - System message kısa, user message detaylı
 - Markdown başlık yerine `### Section` net çalışır
@@ -105,6 +117,7 @@ Sonra <answer> içinde kodu yaz.
 ## Open-Source Modeller (Llama, Mistral, DeepSeek)
 
 **Genel kural:**
+
 - Daha fazla **few-shot örnek** ekle (3-5 yerine 5-10)
 - Daha kısa talimatlar — uzun system prompt'u kaybedebilirler
 - `<thinking>` etiketi daha az güvenilir — açık adım numarası kullan

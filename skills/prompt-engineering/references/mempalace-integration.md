@@ -59,6 +59,7 @@ mempalace search "RAG promptu evidence-first format"
 ### Adım 2: Pattern'i Uyarla
 
 Çıkan pattern'i yeni göreve uyarla. Sıfırdan yazmadığın için:
+
 - Token tasarrufu (200-500 token kaybetmiyorsun)
 - Test edilmiş yapı kullanıyorsun
 - Mantık tutarlılığı yüksek
@@ -122,6 +123,7 @@ notes: |
 ```
 
 Bu metadata sayesinde:
+
 - `mempalace search --filter "model=claude-opus AND score>4"` çalışır
 - Eski/deprecated pattern'leri filtreler
 - Karşılaştırmalı analiz yapabilirsin
@@ -145,6 +147,7 @@ Relations:
 ## Token Verimliliği — Sayılar
 
 Tipik bir RAG prompt yazımı:
+
 - **Sıfırdan**: 500-800 token (talimatlar) + test → ~3000 token
 - **Recall ile**: 100 token (recall query) + adapt → ~600 token
 
@@ -164,6 +167,7 @@ Tipik bir RAG prompt yazımı:
 ## Diğer Memory Sistemleri ile İlişki
 
 MemPalace'a alternatif:
+
 - **Mem0** — bulut tabanlı, RAG odaklı
 - **Zep** — agent memory, knowledge graph
 - **Letta (eski MemGPT)** — recursive summarization

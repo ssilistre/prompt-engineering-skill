@@ -4,7 +4,7 @@
 
 # 🧠 Prompt Engineering Skill
 
-### LLM'lerden tutarlı, doğru ve tekrar üretilebilir çıktılar almak için bir Agent Skill
+## LLM'lerden tutarlı, doğru ve tekrar üretilebilir çıktılar almak için bir Agent Skill
 
 **🇹🇷 Türkçe** &nbsp;·&nbsp; [🇬🇧 English](./README.md)
 
@@ -31,7 +31,7 @@ npx skills add ssilistre/prompt-engineering-skill
 Yapay zekâ projelerinde prompt mühendisliğini sistematik hale getirir. Agent, aşağıdaki durumları yakaladığında otomatik devreye girer ve sana deneyimli bir prompt engineer gibi yaklaşır:
 
 | Durum | Skill Nasıl Yardım Eder |
-|-------|-------------------------|
+| ----- | ----------------------- |
 | LLM'den bozuk veya eksik çıktı alıyorsun | Halüsinasyonun kök sebebini bulur, önleyici teknikler önerir |
 | Sıfırdan yeni bir prompt yazıyorsun | COSTAR veya Chain-of-Thought şablonlarından uygun olanı kullanarak iskeleti hazır verir |
 | RAG sistemi kuruyorsun | Retrieval kalitesi, chunking, re-ranking ve citation desenleri için somut öneriler sunar |
@@ -230,6 +230,7 @@ Classify the incoming customer email into exactly one of these categories:
 ````
 
 **Skill ayrıca şunları ekler:**
+
 - 10 örnekten oluşan golden dataset önerisi (her kategoride 2-3 örnek)
 - LLM-as-judge rubric'i (3 kriter: kategori doğru mu, gereksiz çıktı var mı, edge case'i hangi kategoriye attı)
 - Edge case listesi (boş e-posta, birden fazla intent, sarkastik dil, başka dilde gelen e-posta)

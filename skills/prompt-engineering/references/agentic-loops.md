@@ -65,6 +65,7 @@ def get_user(uid):
 ### Neden Çalışır
 
 Model `<thinking>` bloğunun **stilini** taklit eder. Bir sonraki problem geldiğinde:
+
 - Önce hata mesajını parse eder
 - Kök neden analizi yapar
 - Alternatif çözümleri tartar
